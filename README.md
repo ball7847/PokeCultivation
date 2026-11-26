@@ -6,7 +6,7 @@
 
 ## 문서
 - [게임 기획서](docs/GAME_DESIGN.md): 확정 시스템
-- [문파 및 세계관](docs/FACTIONS.md): 확정 공통 규칙 및 미확정 세력 후보
+- [문파 및 세계관](docs/FACTIONS.md): 확정 공통 규칙 및 100개 세력 목록(세부 설정 미확정)
 - [개발 가이드](docs/DEVELOPMENT_GUIDE.md): 승인 및 인수인계 규칙
 - [결정 이력](docs/DECISION_LOG.md): 주요 선택과 변경
 - [밸런스](docs/BALANCE.md): 수치와 산식

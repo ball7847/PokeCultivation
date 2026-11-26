@@ -3,7 +3,7 @@
 상태: 기획 단계(2026-11-26). 엔진·UI·데이터·저장·배포 기술은 아직 확정되지 않았으며 게임 코드는 작성하지 않았다.
 
 ## 작업 시작
-1. README, GAME_DESIGN, BALANCE, DECISION_LOG, TODO, CHANGELOG를 읽는다.
+1. README, GAME_DESIGN, FACTIONS, BALANCE, DECISION_LOG, TODO, CHANGELOG를 읽는다.
 2. 확정 사항과 미확정 사항을 구분하고 충돌이나 모호함을 사용자에게 보고한다.
 3. 기획 질문은 한 번에 하나씩 진행하고, 사용자의 답변을 반영한다.
 4. 코드 수정 전 범위·대상·검증 방법을 포함한 개발 계획을 작성하여 사용자 승인을 받는다.

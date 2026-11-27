@@ -6,9 +6,9 @@
 
 ## 문서
 - [게임 기획서](docs/GAME_DESIGN.md): 확정 시스템
-- [문파 및 세계관](docs/FACTIONS.md): 확정 공통 규칙 및 100개 세력 목록·특수 포켓몬 역할 현황(일반 후보 미승인)
+- [문파 및 세계관](docs/FACTIONS.md): 확정 공통 규칙 및 101개 세력 목록·특수 포켓몬 역할 현황(일반 후보 미승인)
 - [특수 포켓몬 세계관](docs/SPECIAL_POKEMON.md): 94종 기본 설정 완료 및 극후반 콘텐츠 방향
-- [세력 종합 기획안](docs/FACTION_PROPOSAL.md): 미승인 100개 세력별 속성·특징·종족 후보
+- [세력 종합 기획안](docs/FACTION_PROPOSAL.md): 미승인 101개 세력별 속성·특징·종족 후보
 - [개발 가이드](docs/DEVELOPMENT_GUIDE.md): 승인 및 인수인계 규칙
 - [결정 이력](docs/DECISION_LOG.md): 주요 선택과 변경
 - [밸런스](docs/BALANCE.md): 수치와 산식
